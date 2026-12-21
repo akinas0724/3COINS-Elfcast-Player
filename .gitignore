@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.deps/
+build/
+dist/
+*.exe
+*.dll
+*.bin
+*.romfs
+*.mp4
+!Step5.mp4
+.env
