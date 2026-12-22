@@ -1,0 +1,20 @@
+Third-party components for local Windows builds
+
+The project MIT license does not cover third-party components.
+No dependency binaries are included in the source release.
+
+Python 3.12 - PSF license and other notices, see licenses/Python.txt
+PyUSB - BSD, see licenses/PyUSB.txt
+PyAV - BSD-3-Clause, see licenses/PyAV-LICENSE.txt and PyAV-AUTHORS.rst
+PyAV FFmpeg DLLs - LGPLv3 or later in the tested wheel, https://ffmpeg.org/legal.html
+FFmpeg CLI 9.0.2 Gyan full with x264 - GPLv3, see licenses/FFmpeg-LICENSE.txt
+https://github.com/GyanD/codexffmpeg/releases/tag/9.0.2
+Qt, PySide6 Essentials and Shiboken6 - LGPLv3 option for applicable modules
+https://doc.qt.io/qtforpython-6/licenses.html
+libusb - LGPL-2.1 or later, https://github.com/libusb/libusb
+libusb-package - Apache-2.0, https://pypi.org/project/libusb-package/
+PyInstaller - GPL with bootloader exception, https://pyinstaller.org/en/stable/license.html
+
+This inventory is for source users. Before redistributing a local build,
+check all bundled components and provide their required notices, license
+texts, corresponding sources and replacement or relinking instructions.

@@ -9,7 +9,7 @@ a = Analysis(
     ['player.py'],
     pathex=[],
     binaries=[('libusb-1.0.dll', '.')],
-    datas=[('player.ico', '.'), ('Step5.mp4', '.'), ('FFmpeg-LICENSE.txt', '.'), ('ffmpeg.exe', '.')],
+    datas=[('player.ico', '.'), ('Step5.mp4', '.'), ('licenses','licenses'), ('LICENSE','.'), ('THIRD_PARTY_NOTICES.txt','.'), ('ffmpeg.exe', '.')],
     hiddenimports=hiddenimports,
     hookspath=[],
     hooksconfig={},
@@ -23,9 +23,9 @@ pyz = PYZ(a.pure)
 exe = EXE(
     pyz,
     a.scripts,
-    a.binaries,
-    a.datas,
+
     [],
+    exclude_binaries=True,
     name='ElfcastPlayer',
     debug=False,
     bootloader_ignore_signals=False,
@@ -41,3 +41,4 @@ exe = EXE(
     entitlements_file=None,
     icon=['player.ico'],
 )
+collect = COLLECT(exe, a.binaries, a.datas, strip=False, upx=False, name='ElfcastPlayer')
